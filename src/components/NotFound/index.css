@@ -1,0 +1,10 @@
+/* src/components/NotFound/index.css */
+.not-found-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1e293b;
+  color: #ffffff;
+  font-family: 'Bree Serif';
+}

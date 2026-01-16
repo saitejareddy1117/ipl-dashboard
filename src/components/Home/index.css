@@ -1,0 +1,31 @@
+/* src/components/Home/index.css */
+.home-bg {
+  background-color: #1e293b;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Bree Serif';
+  color: #ffffff;
+}
+
+.ipl-header {
+  display: flex;
+  align-items: center;
+}
+
+.ipl-logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.ipl-heading {
+  font-size: 24px;
+}
+
+.teams-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
